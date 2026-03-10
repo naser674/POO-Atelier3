@@ -34,3 +34,10 @@ class Parc:
         print("Voiture retirée du parc")
 
         print("Places libress :", self.calculerNbrPlacesLibres())
+
+        def calculerNbrPlacesLibres(self):
+            return self.capacite - len(self.listeVoitures)
+
+        def main():
+            # Création du parc (capacité 3)
+            parc = Parc(1, "Toronto-Downtown", 3)
