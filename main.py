@@ -18,14 +18,19 @@ class Parc:
         self.listeVoitures = []
 
     def entrerVoiture(self, voiture):
-
-        if voiture in self.listeVoitures:
-            print("La voiture existe déjà dans le parc")
-            return
-
         if len(self.listeVoitures) >= self.capacite:
             print("Le parc est plein")
             return
 
         self.listeVoitures.append(voiture)
         print("Voiture ajoutée au parc")
+    def sortirVoiture(self, voiture):
+
+        if voiture not in self.listeVoitures:
+            print("Cette voiture n'est pas dans le parc")
+            return
+
+        self.listeVoitures.remove(voiture)
+        print("Voiture retirée du parc")
+
+        print("Places libres :", self.calculerNbrPlacesLibres())
