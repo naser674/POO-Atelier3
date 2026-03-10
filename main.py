@@ -9,11 +9,23 @@ class voiture:
             print("Matricule:", self.matricule)
             print("Marque:", self.marque)
             print("Couleur:", self.couleur)
-
 class Parc:
-     def __init__(self, id, adresse, capacite):
-                    self.id = id
-                    self.adresse = adresse
-                    self.capacite = capacite
-                    self.listeVoitures = []
 
+    def __init__(self, id, adresse, capacite):
+        self.id = id
+        self.adresse = adresse
+        self.capacite = capacite
+        self.listeVoitures = []
+
+    def entrerVoiture(self, voiture):
+
+        if voiture in self.listeVoitures:
+            print("La voiture existe déjà dans le parc")
+            return
+
+        if len(self.listeVoitures) >= self.capacite:
+            print("Le parc est plein")
+            return
+
+        self.listeVoitures.append(voiture)
+        print("Voiture ajoutée au parc")
