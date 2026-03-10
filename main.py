@@ -48,3 +48,9 @@ class Parc:
             parc.entrerVoiture(v2)
             parc.entrerVoiture(v3)
             print("Places libres:", parc.calculerNbrPlacesLibres())
+            print("\n---- Sortie d'une voiture ----")
+            parc.sortirVoiture(v2)
+            print("Places libres restantes:", parc.calculerNbrPlacesLibres())
+
+            if __name__ == "__main__":
+                main()
