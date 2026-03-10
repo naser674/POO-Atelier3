@@ -39,5 +39,7 @@ class Parc:
             return self.capacite - len(self.listeVoitures)
 
         def main():
-            # Création du parc (capacité 3)
             parc = Parc(1, "Toronto-Downtown", 3)
+            v1 = voiture("WX1 Y32", "Toyota Yaris", "Rouge")
+            v2 = voiture("BB3 SZ6", "Honda Civic", "Noir")
+            v3 = voiture("C7D P89", "Porche", "Blanc")
