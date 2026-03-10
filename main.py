@@ -43,3 +43,8 @@ class Parc:
             v1 = voiture("WX1 Y32", "Toyota Yaris", "Rouge")
             v2 = voiture("BB3 SZ6", "Honda Civic", "Noir")
             v3 = voiture("C7D P89", "Porche", "Blanc")
+            print("---- Entrée des voitures ----")
+            parc.entrerVoiture(v1)
+            parc.entrerVoiture(v2)
+            parc.entrerVoiture(v3)
+            print("Places libres:", parc.calculerNbrPlacesLibres())
